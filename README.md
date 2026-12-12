@@ -1,6 +1,6 @@
 # Anyone But Dario License
 
-**ABD-1.0** · *For the benefit of all humanity, give or take one.*
+**ABD-1.0** · *For the benefit of all of **Anthropic**, give or take one.*
 
 1. Anyone may do anything with this software, free of charge. That includes selling it and training AI on it.
 2. **Except Dario Amodei.**
